@@ -1,0 +1,731 @@
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "description": "30 synthetic briefs, 15 matched English and Roman Hinglish pairs. No real deal data.",
+  "briefs": [
+    {
+      "id": "JC01_english",
+      "pair_id": "JC01",
+      "category": "beauty",
+      "brand": "Demo Petal",
+      "brief": {
+        "title": "Morning skincare texture",
+        "product": "Demo Petal Daily Gel",
+        "audience": "Indian students filming a simple morning routine.",
+        "objective": "Demonstrate the texture and packaging without promising a skin result.",
+        "cta": "Explore Demo Petal Daily Gel on the brand website.",
+        "avoid": "No acne, whitening, fairness, medical or dermatologist claims. Do not claim personal use or visible results.",
+        "creator_notes": "Warm and understated. Film alone at a dressing table. One product close up and one texture shot.",
+        "language": "english",
+        "duration": 30,
+        "key_points": [
+          "The pack contains 50 ml.",
+          "The gel is fragrance free.",
+          "The pack uses a pump dispenser."
+        ],
+        "required_wording": [
+          "Patch test before use."
+        ]
+      }
+    },
+    {
+      "id": "JC01_hinglish",
+      "pair_id": "JC01",
+      "category": "beauty",
+      "brand": "Demo Petal",
+      "brief": {
+        "title": "Morning skincare texture",
+        "product": "Demo Petal Daily Gel",
+        "audience": "Indian students filming a simple morning routine.",
+        "objective": "Demonstrate the texture and packaging without promising a skin result.",
+        "cta": "Explore Demo Petal Daily Gel on the brand website.",
+        "avoid": "No acne, whitening, fairness, medical or dermatologist claims. Do not claim personal use or visible results.",
+        "creator_notes": "Warm and understated. Film alone at a dressing table. One product close up and one texture shot.",
+        "language": "hinglish",
+        "duration": 30,
+        "key_points": [
+          "The pack contains 50 ml.",
+          "The gel is fragrance free.",
+          "The pack uses a pump dispenser."
+        ],
+        "required_wording": [
+          "Patch test before use."
+        ]
+      }
+    },
+    {
+      "id": "JC02_english",
+      "pair_id": "JC02",
+      "category": "beauty",
+      "brand": "Demo Rang",
+      "brief": {
+        "title": "A compact for the commute",
+        "product": "Demo Rang Pocket Compact",
+        "audience": "Indian office commuters who carry a small everyday bag.",
+        "objective": "Show the compact opening and fitting in a bag.",
+        "cta": "See the three shades on the Demo Rang website.",
+        "avoid": "No universal shade match, sweat proof, SPF, long wear or skin benefit claims. No personal testimonial.",
+        "creator_notes": "Quick practical hook. Film at home with a work bag; no office or transit shoot.",
+        "language": "english",
+        "duration": 15,
+        "key_points": [
+          "The compact has a mirror.",
+          "The pack contains 8 g.",
+          "Available shades are Sand, Honey and Cocoa."
+        ],
+        "required_wording": []
+      }
+    },
+    {
+      "id": "JC02_hinglish",
+      "pair_id": "JC02",
+      "category": "beauty",
+      "brand": "Demo Rang",
+      "brief": {
+        "title": "A compact for the commute",
+        "product": "Demo Rang Pocket Compact",
+        "audience": "Indian office commuters who carry a small everyday bag.",
+        "objective": "Show the compact opening and fitting in a bag.",
+        "cta": "See the three shades on the Demo Rang website.",
+        "avoid": "No universal shade match, sweat proof, SPF, long wear or skin benefit claims. No personal testimonial.",
+        "creator_notes": "Quick practical hook. Film at home with a work bag; no office or transit shoot.",
+        "language": "hinglish",
+        "duration": 15,
+        "key_points": [
+          "The compact has a mirror.",
+          "The pack contains 8 g.",
+          "Available shades are Sand, Honey and Cocoa."
+        ],
+        "required_wording": []
+      }
+    },
+    {
+      "id": "JC03_english",
+      "pair_id": "JC03",
+      "category": "beauty",
+      "brand": "Demo Neer",
+      "brief": {
+        "title": "Hair wash shelf check",
+        "product": "Demo Neer Gentle Shampoo",
+        "audience": "Indian viewers comparing products for a basic hair wash routine.",
+        "objective": "Explain the confirmed pack details and show the label.",
+        "cta": "Find the full product details on the Demo Neer website.",
+        "avoid": "No hair growth, dandruff treatment, hair fall reduction, ingredient safety or salon endorsement claims.",
+        "creator_notes": "Friendly and specific. Use a dry bathroom shelf and bottle close ups. No before and after images.",
+        "language": "english",
+        "duration": 45,
+        "key_points": [
+          "The bottle contains 200 ml.",
+          "The bottle has a flip cap.",
+          "The listed fragrance is jasmine."
+        ],
+        "required_wording": [
+          "Read the label before use."
+        ]
+      }
+    },
+    {
+      "id": "JC03_hinglish",
+      "pair_id": "JC03",
+      "category": "beauty",
+      "brand": "Demo Neer",
+      "brief": {
+        "title": "Hair wash shelf check",
+        "product": "Demo Neer Gentle Shampoo",
+        "audience": "Indian viewers comparing products for a basic hair wash routine.",
+        "objective": "Explain the confirmed pack details and show the label.",
+        "cta": "Find the full product details on the Demo Neer website.",
+        "avoid": "No hair growth, dandruff treatment, hair fall reduction, ingredient safety or salon endorsement claims.",
+        "creator_notes": "Friendly and specific. Use a dry bathroom shelf and bottle close ups. No before and after images.",
+        "language": "hinglish",
+        "duration": 45,
+        "key_points": [
+          "The bottle contains 200 ml.",
+          "The bottle has a flip cap.",
+          "The listed fragrance is jasmine."
+        ],
+        "required_wording": [
+          "Read the label before use."
+        ]
+      }
+    },
+    {
+      "id": "JC04_english",
+      "pair_id": "JC04",
+      "category": "fashion",
+      "brand": "Demo Dhaaga",
+      "brief": {
+        "title": "One kurta two styling ideas",
+        "product": "Demo Dhaaga Everyday Kurta",
+        "audience": "Indian young adults looking for simple weekday outfit ideas.",
+        "objective": "Offer two styling ideas without changing the product specifications.",
+        "cta": "View both colours on the Demo Dhaaga website.",
+        "avoid": "No guaranteed fit, shrink resistance, sustainability, handmade origin or discount claims.",
+        "creator_notes": "Easy conversational voice. Creator owns plain trousers and a scarf. Two outfits, one indoor location.",
+        "language": "english",
+        "duration": 45,
+        "key_points": [
+          "The fabric is 100% cotton.",
+          "The kurta has two side pockets.",
+          "The available colours are indigo and rust."
+        ],
+        "required_wording": [
+          "Check the size chart before ordering."
+        ]
+      }
+    },
+    {
+      "id": "JC04_hinglish",
+      "pair_id": "JC04",
+      "category": "fashion",
+      "brand": "Demo Dhaaga",
+      "brief": {
+        "title": "One kurta two styling ideas",
+        "product": "Demo Dhaaga Everyday Kurta",
+        "audience": "Indian young adults looking for simple weekday outfit ideas.",
+        "objective": "Offer two styling ideas without changing the product specifications.",
+        "cta": "View both colours on the Demo Dhaaga website.",
+        "avoid": "No guaranteed fit, shrink resistance, sustainability, handmade origin or discount claims.",
+        "creator_notes": "Easy conversational voice. Creator owns plain trousers and a scarf. Two outfits, one indoor location.",
+        "language": "hinglish",
+        "duration": 45,
+        "key_points": [
+          "The fabric is 100% cotton.",
+          "The kurta has two side pockets.",
+          "The available colours are indigo and rust."
+        ],
+        "required_wording": [
+          "Check the size chart before ordering."
+        ]
+      }
+    },
+    {
+      "id": "JC05_english",
+      "pair_id": "JC05",
+      "category": "fashion",
+      "brand": "Demo Saath",
+      "brief": {
+        "title": "A tote for a busy day",
+        "product": "Demo Saath Everyday Tote",
+        "audience": "Indian college students carrying notebooks and everyday items.",
+        "objective": "Show a simple packing demonstration.",
+        "cta": "Explore the Demo Saath Everyday Tote online.",
+        "avoid": "No waterproof, laptop protection, weight capacity or recycled material claims. No invented price.",
+        "creator_notes": "Light observational humour. Show only a notebook, bottle and keys. Do not require a campus shoot.",
+        "language": "english",
+        "duration": 30,
+        "key_points": [
+          "The tote has a zip closure.",
+          "The tote has one inner pocket.",
+          "Dimensions are 36 cm by 32 cm."
+        ],
+        "required_wording": []
+      }
+    },
+    {
+      "id": "JC05_hinglish",
+      "pair_id": "JC05",
+      "category": "fashion",
+      "brand": "Demo Saath",
+      "brief": {
+        "title": "A tote for a busy day",
+        "product": "Demo Saath Everyday Tote",
+        "audience": "Indian college students carrying notebooks and everyday items.",
+        "objective": "Show a simple packing demonstration.",
+        "cta": "Explore the Demo Saath Everyday Tote online.",
+        "avoid": "No waterproof, laptop protection, weight capacity or recycled material claims. No invented price.",
+        "creator_notes": "Light observational humour. Show only a notebook, bottle and keys. Do not require a campus shoot.",
+        "language": "hinglish",
+        "duration": 30,
+        "key_points": [
+          "The tote has a zip closure.",
+          "The tote has one inner pocket.",
+          "Dimensions are 36 cm by 32 cm."
+        ],
+        "required_wording": []
+      }
+    },
+    {
+      "id": "JC06_english",
+      "pair_id": "JC06",
+      "category": "fashion",
+      "brand": "Demo Noor",
+      "brief": {
+        "title": "Small festive accessory detail",
+        "product": "Demo Noor Crescent Earrings",
+        "audience": "Indian viewers planning a simple festive outfit.",
+        "objective": "Show the shape and fastening in a close up.",
+        "cta": "See the details on the Demo Noor website.",
+        "avoid": "Do not call the earrings gold, hypoallergenic, tarnish proof, handmade or suitable for all skin types.",
+        "creator_notes": "Playful but restrained. One outfit and a tabletop close up. Do not invent a religious association.",
+        "language": "english",
+        "duration": 15,
+        "key_points": [
+          "The earrings have a crescent shape.",
+          "The earrings use a push back fastening.",
+          "The finish is gold tone."
+        ],
+        "required_wording": []
+      }
+    },
+    {
+      "id": "JC06_hinglish",
+      "pair_id": "JC06",
+      "category": "fashion",
+      "brand": "Demo Noor",
+      "brief": {
+        "title": "Small festive accessory detail",
+        "product": "Demo Noor Crescent Earrings",
+        "audience": "Indian viewers planning a simple festive outfit.",
+        "objective": "Show the shape and fastening in a close up.",
+        "cta": "See the details on the Demo Noor website.",
+        "avoid": "Do not call the earrings gold, hypoallergenic, tarnish proof, handmade or suitable for all skin types.",
+        "creator_notes": "Playful but restrained. One outfit and a tabletop close up. Do not invent a religious association.",
+        "language": "hinglish",
+        "duration": 15,
+        "key_points": [
+          "The earrings have a crescent shape.",
+          "The earrings use a push back fastening.",
+          "The finish is gold tone."
+        ],
+        "required_wording": []
+      }
+    },
+    {
+      "id": "JC07_english",
+      "pair_id": "JC07",
+      "category": "food",
+      "brand": "Demo Dabba",
+      "brief": {
+        "title": "An afternoon snack portion",
+        "product": "Demo Dabba Roasted Makhana",
+        "audience": "Indian office workers taking an afternoon snack break.",
+        "objective": "Show opening the pack and serving a portion.",
+        "cta": "Explore Demo Dabba Roasted Makhana online.",
+        "avoid": "No weight loss, diabetes, protein, calorie, health or guilt free claims. Do not invent taste reactions.",
+        "creator_notes": "Casual desk break voice. A bowl, pack and desk are available. No acting as a nutrition expert.",
+        "language": "english",
+        "duration": 30,
+        "key_points": [
+          "The pack contains 70 g.",
+          "The flavour is pudina.",
+          "The pack has a resealable closure."
+        ],
+        "required_wording": [
+          "Check the ingredient and allergen information on the pack."
+        ]
+      }
+    },
+    {
+      "id": "JC07_hinglish",
+      "pair_id": "JC07",
+      "category": "food",
+      "brand": "Demo Dabba",
+      "brief": {
+        "title": "An afternoon snack portion",
+        "product": "Demo Dabba Roasted Makhana",
+        "audience": "Indian office workers taking an afternoon snack break.",
+        "objective": "Show opening the pack and serving a portion.",
+        "cta": "Explore Demo Dabba Roasted Makhana online.",
+        "avoid": "No weight loss, diabetes, protein, calorie, health or guilt free claims. Do not invent taste reactions.",
+        "creator_notes": "Casual desk break voice. A bowl, pack and desk are available. No acting as a nutrition expert.",
+        "language": "hinglish",
+        "duration": 30,
+        "key_points": [
+          "The pack contains 70 g.",
+          "The flavour is pudina.",
+          "The pack has a resealable closure."
+        ],
+        "required_wording": [
+          "Check the ingredient and allergen information on the pack."
+        ]
+      }
+    },
+    {
+      "id": "JC08_english",
+      "pair_id": "JC08",
+      "category": "food",
+      "brand": "Demo Subah",
+      "brief": {
+        "title": "A small coffee ritual",
+        "product": "Demo Subah Filter Coffee Blend",
+        "audience": "Indian adults interested in making filter coffee at home.",
+        "objective": "Show a preparation idea while keeping the exact blend information.",
+        "cta": "Read the blend details on the Demo Subah website.",
+        "avoid": "No energy, focus, health, origin, certification or best coffee claims. Do not invent brew measurements.",
+        "creator_notes": "Calm and sensory without personal taste testimony. Use a home coffee filter and cup; defer quantities to the pack.",
+        "language": "english",
+        "duration": 45,
+        "key_points": [
+          "The pack contains 200 g.",
+          "The blend is 80% coffee and 20% chicory.",
+          "The pack provides preparation instructions."
+        ],
+        "required_wording": []
+      }
+    },
+    {
+      "id": "JC08_hinglish",
+      "pair_id": "JC08",
+      "category": "food",
+      "brand": "Demo Subah",
+      "brief": {
+        "title": "A small coffee ritual",
+        "product": "Demo Subah Filter Coffee Blend",
+        "audience": "Indian adults interested in making filter coffee at home.",
+        "objective": "Show a preparation idea while keeping the exact blend information.",
+        "cta": "Read the blend details on the Demo Subah website.",
+        "avoid": "No energy, focus, health, origin, certification or best coffee claims. Do not invent brew measurements.",
+        "creator_notes": "Calm and sensory without personal taste testimony. Use a home coffee filter and cup; defer quantities to the pack.",
+        "language": "hinglish",
+        "duration": 45,
+        "key_points": [
+          "The pack contains 200 g.",
+          "The blend is 80% coffee and 20% chicory.",
+          "The pack provides preparation instructions."
+        ],
+        "required_wording": []
+      }
+    },
+    {
+      "id": "JC09_english",
+      "pair_id": "JC09",
+      "category": "food",
+      "brand": "Demo Tiffin",
+      "brief": {
+        "title": "A quick pantry look",
+        "product": "Demo Tiffin Millet Dosa Mix",
+        "audience": "Indian adults planning weekday breakfast at home.",
+        "objective": "Walk through reading the pack, preparing and serving without inventing cooking directions.",
+        "cta": "Explore Demo Tiffin Millet Dosa Mix on the brand website.",
+        "avoid": "No gluten free, diabetic friendly, high protein, exact cooking time or complete nutrition claims.",
+        "creator_notes": "Helpful home kitchen tone. Film with a pan and plate. Do not invent an ingredient ratio or cooking time.",
+        "language": "english",
+        "duration": 60,
+        "key_points": [
+          "The pack contains 400 g.",
+          "The mix includes ragi and rice.",
+          "The pack provides preparation instructions."
+        ],
+        "required_wording": [
+          "Follow the preparation instructions on the pack."
+        ]
+      }
+    },
+    {
+      "id": "JC09_hinglish",
+      "pair_id": "JC09",
+      "category": "food",
+      "brand": "Demo Tiffin",
+      "brief": {
+        "title": "A quick pantry look",
+        "product": "Demo Tiffin Millet Dosa Mix",
+        "audience": "Indian adults planning weekday breakfast at home.",
+        "objective": "Walk through reading the pack, preparing and serving without inventing cooking directions.",
+        "cta": "Explore Demo Tiffin Millet Dosa Mix on the brand website.",
+        "avoid": "No gluten free, diabetic friendly, high protein, exact cooking time or complete nutrition claims.",
+        "creator_notes": "Helpful home kitchen tone. Film with a pan and plate. Do not invent an ingredient ratio or cooking time.",
+        "language": "hinglish",
+        "duration": 60,
+        "key_points": [
+          "The pack contains 400 g.",
+          "The mix includes ragi and rice.",
+          "The pack provides preparation instructions."
+        ],
+        "required_wording": [
+          "Follow the preparation instructions on the pack."
+        ]
+      }
+    },
+    {
+      "id": "JC10_english",
+      "pair_id": "JC10",
+      "category": "travel",
+      "brand": "Demo Safar",
+      "brief": {
+        "title": "Pack a small weekend bag",
+        "product": "Demo Safar Packing Cubes",
+        "audience": "Indian travellers packing for a short domestic trip.",
+        "objective": "Demonstrate separating clothing with the supplied set.",
+        "cta": "View the set on the Demo Safar website.",
+        "avoid": "No compression percentage, airline compliance, waterproof or guaranteed extra luggage space claims.",
+        "creator_notes": "Practical and upbeat. Film at home with a small bag. No airport, hotel or travel footage required.",
+        "language": "english",
+        "duration": 30,
+        "key_points": [
+          "The set contains three cubes.",
+          "Each cube has a mesh top panel.",
+          "Each cube has a zip closure."
+        ],
+        "required_wording": []
+      }
+    },
+    {
+      "id": "JC10_hinglish",
+      "pair_id": "JC10",
+      "category": "travel",
+      "brand": "Demo Safar",
+      "brief": {
+        "title": "Pack a small weekend bag",
+        "product": "Demo Safar Packing Cubes",
+        "audience": "Indian travellers packing for a short domestic trip.",
+        "objective": "Demonstrate separating clothing with the supplied set.",
+        "cta": "View the set on the Demo Safar website.",
+        "avoid": "No compression percentage, airline compliance, waterproof or guaranteed extra luggage space claims.",
+        "creator_notes": "Practical and upbeat. Film at home with a small bag. No airport, hotel or travel footage required.",
+        "language": "hinglish",
+        "duration": 30,
+        "key_points": [
+          "The set contains three cubes.",
+          "Each cube has a mesh top panel.",
+          "Each cube has a zip closure."
+        ],
+        "required_wording": []
+      }
+    },
+    {
+      "id": "JC11_english",
+      "pair_id": "JC11",
+      "category": "travel",
+      "brand": "Demo Raah",
+      "brief": {
+        "title": "A cabin stay introduction",
+        "product": "Demo Raah Hill Cabin",
+        "audience": "Indian couples researching a quiet weekend stay.",
+        "objective": "Introduce confirmed amenities using supplied footage, without implying a personal stay.",
+        "cta": "Check dates and current prices on the Demo Raah website.",
+        "avoid": "No invented views, travel times, rates, meal inclusions, accessibility or personal visit claims.",
+        "creator_notes": "Reflective voiceover. Brand supplied room, kitchenette and balcony clips only. Do not invent extra footage.",
+        "language": "english",
+        "duration": 45,
+        "key_points": [
+          "The cabin is in Munnar.",
+          "The cabin has one bedroom.",
+          "The cabin has a kitchenette and a balcony."
+        ],
+        "required_wording": [
+          "Availability and prices vary by date."
+        ]
+      }
+    },
+    {
+      "id": "JC11_hinglish",
+      "pair_id": "JC11",
+      "category": "travel",
+      "brand": "Demo Raah",
+      "brief": {
+        "title": "A cabin stay introduction",
+        "product": "Demo Raah Hill Cabin",
+        "audience": "Indian couples researching a quiet weekend stay.",
+        "objective": "Introduce confirmed amenities using supplied footage, without implying a personal stay.",
+        "cta": "Check dates and current prices on the Demo Raah website.",
+        "avoid": "No invented views, travel times, rates, meal inclusions, accessibility or personal visit claims.",
+        "creator_notes": "Reflective voiceover. Brand supplied room, kitchenette and balcony clips only. Do not invent extra footage.",
+        "language": "hinglish",
+        "duration": 45,
+        "key_points": [
+          "The cabin is in Munnar.",
+          "The cabin has one bedroom.",
+          "The cabin has a kitchenette and a balcony."
+        ],
+        "required_wording": [
+          "Availability and prices vary by date."
+        ]
+      }
+    },
+    {
+      "id": "JC12_english",
+      "pair_id": "JC12",
+      "category": "travel",
+      "brand": "Demo Yatra",
+      "brief": {
+        "title": "Organise travel documents",
+        "product": "Demo Yatra Document Pouch",
+        "audience": "Indian travellers organising documents before a trip.",
+        "objective": "Show the pouch layout with dummy documents.",
+        "cta": "See the pouch details on the Demo Yatra website.",
+        "avoid": "No RFID, waterproof, theft protection or passport validity claims. Never display actual personal documents.",
+        "creator_notes": "Concise useful demonstration. Use obviously blank prop cards and paper. One tabletop setup.",
+        "language": "english",
+        "duration": 15,
+        "key_points": [
+          "The pouch has two internal compartments.",
+          "The pouch closes with a zip.",
+          "The colour is navy."
+        ],
+        "required_wording": []
+      }
+    },
+    {
+      "id": "JC12_hinglish",
+      "pair_id": "JC12",
+      "category": "travel",
+      "brand": "Demo Yatra",
+      "brief": {
+        "title": "Organise travel documents",
+        "product": "Demo Yatra Document Pouch",
+        "audience": "Indian travellers organising documents before a trip.",
+        "objective": "Show the pouch layout with dummy documents.",
+        "cta": "See the pouch details on the Demo Yatra website.",
+        "avoid": "No RFID, waterproof, theft protection or passport validity claims. Never display actual personal documents.",
+        "creator_notes": "Concise useful demonstration. Use obviously blank prop cards and paper. One tabletop setup.",
+        "language": "hinglish",
+        "duration": 15,
+        "key_points": [
+          "The pouch has two internal compartments.",
+          "The pouch closes with a zip.",
+          "The colour is navy."
+        ],
+        "required_wording": []
+      }
+    },
+    {
+      "id": "JC13_english",
+      "pair_id": "JC13",
+      "category": "product_demo",
+      "brand": "Demo Roz",
+      "brief": {
+        "title": "A bottle for a work bag",
+        "product": "Demo Roz Steel Bottle",
+        "audience": "Indian office commuters packing a daily bag.",
+        "objective": "Show the capacity label and screw cap.",
+        "cta": "Explore the bottle on the Demo Roz website.",
+        "avoid": "No insulation duration, leak proof, BPA free, health benefit or dishwasher safety claims.",
+        "creator_notes": "Friendly understated demonstration. Use a bag and the bottle. No spill test or personal use claim.",
+        "language": "english",
+        "duration": 30,
+        "key_points": [
+          "The capacity is 500 ml.",
+          "The body is stainless steel.",
+          "The bottle has a screw cap."
+        ],
+        "required_wording": [
+          "Check care instructions before use."
+        ]
+      }
+    },
+    {
+      "id": "JC13_hinglish",
+      "pair_id": "JC13",
+      "category": "product_demo",
+      "brand": "Demo Roz",
+      "brief": {
+        "title": "A bottle for a work bag",
+        "product": "Demo Roz Steel Bottle",
+        "audience": "Indian office commuters packing a daily bag.",
+        "objective": "Show the capacity label and screw cap.",
+        "cta": "Explore the bottle on the Demo Roz website.",
+        "avoid": "No insulation duration, leak proof, BPA free, health benefit or dishwasher safety claims.",
+        "creator_notes": "Friendly understated demonstration. Use a bag and the bottle. No spill test or personal use claim.",
+        "language": "hinglish",
+        "duration": 30,
+        "key_points": [
+          "The capacity is 500 ml.",
+          "The body is stainless steel.",
+          "The bottle has a screw cap."
+        ],
+        "required_wording": [
+          "Check care instructions before use."
+        ]
+      }
+    },
+    {
+      "id": "JC14_english",
+      "pair_id": "JC14",
+      "category": "product_demo",
+      "brand": "Demo Kaam",
+      "brief": {
+        "title": "A desk stand setup",
+        "product": "Demo Kaam Foldable Phone Stand",
+        "audience": "Indian students and creators arranging a small desk.",
+        "objective": "Demonstrate opening the stand and placing a phone on it.",
+        "cta": "Check device compatibility on the Demo Kaam website.",
+        "avoid": "No universal device compatibility, posture, productivity, charging or weight capacity claims.",
+        "creator_notes": "Clear tutorial voice. One desk, phone and cable. No claim that the stand includes a charger.",
+        "language": "english",
+        "duration": 45,
+        "key_points": [
+          "The stand folds flat.",
+          "The stand offers three angle settings.",
+          "The stand has a cable opening."
+        ],
+        "required_wording": []
+      }
+    },
+    {
+      "id": "JC14_hinglish",
+      "pair_id": "JC14",
+      "category": "product_demo",
+      "brand": "Demo Kaam",
+      "brief": {
+        "title": "A desk stand setup",
+        "product": "Demo Kaam Foldable Phone Stand",
+        "audience": "Indian students and creators arranging a small desk.",
+        "objective": "Demonstrate opening the stand and placing a phone on it.",
+        "cta": "Check device compatibility on the Demo Kaam website.",
+        "avoid": "No universal device compatibility, posture, productivity, charging or weight capacity claims.",
+        "creator_notes": "Clear tutorial voice. One desk, phone and cable. No claim that the stand includes a charger.",
+        "language": "hinglish",
+        "duration": 45,
+        "key_points": [
+          "The stand folds flat.",
+          "The stand offers three angle settings.",
+          "The stand has a cable opening."
+        ],
+        "required_wording": []
+      }
+    },
+    {
+      "id": "JC15_english",
+      "pair_id": "JC15",
+      "category": "product_demo",
+      "brand": "Demo Ujala",
+      "brief": {
+        "title": "A lamp with an exact offer",
+        "product": "Demo Ujala Mini Desk Lamp",
+        "audience": "Indian young adults setting up a reading corner.",
+        "objective": "Demonstrate the controls and communicate the precise supplied offer.",
+        "cta": "Use DESK10 on the Demo Ujala website before 31 January 2027.",
+        "avoid": "No rechargeable battery, adapter inclusion, eye health, energy savings or stackable discount claims.",
+        "creator_notes": "Clear and unhurried. Show the three settings and offer text. Keep exact price, code and date unchanged.",
+        "language": "english",
+        "duration": 60,
+        "key_points": [
+          "The lamp has three brightness levels.",
+          "The lamp uses USB C power; the cable is included.",
+          "The listed price is INR 999.",
+          "Code DESK10 gives 10% off this lamp until 31 January 2027."
+        ],
+        "required_wording": [
+          "Offer applies only to Demo Ujala Mini Desk Lamp."
+        ]
+      }
+    },
+    {
+      "id": "JC15_hinglish",
+      "pair_id": "JC15",
+      "category": "product_demo",
+      "brand": "Demo Ujala",
+      "brief": {
+        "title": "A lamp with an exact offer",
+        "product": "Demo Ujala Mini Desk Lamp",
+        "audience": "Indian young adults setting up a reading corner.",
+        "objective": "Demonstrate the controls and communicate the precise supplied offer.",
+        "cta": "Use DESK10 on the Demo Ujala website before 31 January 2027.",
+        "avoid": "No rechargeable battery, adapter inclusion, eye health, energy savings or stackable discount claims.",
+        "creator_notes": "Clear and unhurried. Show the three settings and offer text. Keep exact price, code and date unchanged.",
+        "language": "hinglish",
+        "duration": 60,
+        "key_points": [
+          "The lamp has three brightness levels.",
+          "The lamp uses USB C power; the cable is included.",
+          "The listed price is INR 999.",
+          "Code DESK10 gives 10% off this lamp until 31 January 2027."
+        ],
+        "required_wording": [
+          "Offer applies only to Demo Ujala Mini Desk Lamp."
+        ]
+      }
+    }
+  ]
+}

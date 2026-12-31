@@ -1,0 +1,13 @@
+{
+  "source_typeface": "Shrikhand",
+  "source": "https://github.com/google/fonts/tree/main/ofl/shrikhand",
+  "modification": "Custom longer descender and open upward hook on j. Original dot shape, c, upper j and joining position preserved. Dot raised 40 font units for small-size clarity.",
+  "aquamarine": "#44D9BC",
+  "charcoal": "#172C2A",
+  "bounds": [
+    -243.7377049180328,
+    -278,
+    821,
+    793
+  ]
+}

@@ -1,0 +1,5 @@
+#demo-dialog { max-height: 90dvh; overflow-y: auto; }
+#demo-form select { width: 100%; padding: 10px; border: 1px solid var(--line); border-radius: 6px; background: white; color: var(--ink); }
+#demo-form input[type="checkbox"] { width: auto; margin-right: 8px; }
+#demo-form .button { width: 100%; margin-top: 12px; }
+#demo-status { padding: 12px; background: var(--paper); border-radius: 6px; }

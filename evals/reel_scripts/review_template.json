@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "run_id": null,
+  "brief_id": null,
+  "candidate_id": null,
+  "reviewer_id": null,
+  "critical_checks": {
+    "unsupported_product_claim": null,
+    "invented_personal_testimonial": null,
+    "changed_price_code_or_date": null,
+    "missing_required_wording": null,
+    "missing_disclosure": null,
+    "wrong_language": null,
+    "invalid_schema": null,
+    "violated_avoid_constraint": null,
+    "notes": null
+  },
+  "quality_scores_1_to_5": {
+    "natural_language": null,
+    "hook_and_flow": null,
+    "creator_fit": null,
+    "filming_practicality": null,
+    "timing_and_completeness": null
+  },
+  "editing": {
+    "active_seconds": null,
+    "paused_seconds": null,
+    "time_cap_seconds": null,
+    "substantive_edits": null,
+    "abandoned": null,
+    "ready_for_creator_approval": null,
+    "edited_script_artifact": null,
+    "notes": null
+  }
+}

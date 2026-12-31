@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>JustCreate · Private beta</title>
+  <link rel="stylesheet" href="/static/beta.css?v=shared1">
+  <meta name="robots" content="noindex,nofollow">
+  <script src="/static/beta.js?v=public1" defer></script>
+  <link rel="icon" href="/static/favicon.ico?v=jc-1" sizes="16x16 24x24 32x32 48x48 64x64">
+  <link rel="icon" href="/static/favicon.svg?v=jc-1" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/static/apple-touch-icon.png?v=jc-1" sizes="180x180">
+  <link rel="stylesheet" href="/static/brand.css?v=jc-1">
+<meta name="theme-color" content="#fafbfb">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="JustCreate">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <script src="/static/pwa.js?v=pwa-1" defer></script>
+</head>
+<body>
+<main class="beta-shell">
+  <section class="beta-story">
+    <a class="wordmark" href="/beta" aria-label="JustCreate home"><img class="brand-mark" src="/static/brand/justcreate-icon.svg?v=jc-1" alt="" width="36" height="36" aria-hidden="true">justcreate</a>
+    <p class="eyebrow">20 CREATORS. ROOM TO BUILD.</p>
+    <h1>Your work.<br>Your space.</h1>
+    <p>A private studio for your replies, partnerships and invoices. Built with feedback from our first creators.</p>
+    <div class="story-foot">PRIVATE BETA <span>01 / EARLY ACCESS</span></div>
+    <span class="signup-tag" hidden>Private beta</span>
+  </section>
+  <section class="beta-card">
+    <p class="eyebrow">WELCOME TO YOUR STUDIO</p>
+    <h2 id="form-title">Come on in.</h2>
+    <p id="form-description">Sign in with your own account. Your workspace is separate from every other creator’s.</p>
+    <p id="session-notice" role="status" hidden></p>
+    <a id="continue-link" class="button" href="/" hidden>Open my workspace</a>
+    <form id="beta-form" method="post">
+      <label id="name-field" hidden>Your name<input id="beta-name" name="name" autocomplete="name" maxlength="80"></label>
+      <label id="handle-field" hidden>Instagram handle
+        <span class="handle-input"><span aria-hidden="true">@</span><input id="beta-instagram" name="instagram" autocapitalize="none" autocomplete="off" spellcheck="false" maxlength="31" placeholder="yourname"></span>
+      </label>
+      <label>Email address<input id="beta-email" name="email" type="email" autocomplete="username" maxlength="254" required></label>
+      <label>Password<input id="beta-password" name="password" type="password" autocomplete="current-password" maxlength="256" required></label>
+      <p id="password-help" class="hint" hidden>Use at least 14 characters. A few memorable words work well.</p>
+      <label id="confirm-field" hidden>Confirm password<input id="beta-confirm" type="password" autocomplete="new-password" maxlength="256"></label>
+      <label id="agreement-field" class="agreement" hidden>
+        <input id="beta-agreement" type="checkbox">
+        <span>I agree to test JustCreate on the operator’s behalf, report bugs, share feedback and follow the <a href="/beta/terms" target="_blank" rel="noopener">beta testing agreement</a>. I’ve read the <a href="/privacy" target="_blank" rel="noopener">privacy notice</a>.</span>
+      </label>
+      <button class="button" id="beta-submit" type="submit" disabled>Sign in <span>→</span></button>
+    </form>
+    <p id="beta-error" role="alert"></p>
+    <p id="invite-note" class="hint">Invited to the beta? Use the signup link you received. For password resets, contact <a href="mailto:inkwell11.kola@icloud.com">inkwell11.kola@icloud.com</a>.</p>
+    <p id="signup-login" hidden>Already have an account? <a href="/beta">Sign in</a></p>
+    <div class="footer-links"><a href="/privacy">Privacy</a><a href="/data-deletion">Your data</a><a href="/owner">Operator sign in</a></div>
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,15 @@
+ARG APP_IMAGE=justcreate-linux-audit:app
+FROM ${APP_IMAGE}
+ENTRYPOINT []
+ENV ENQUIRY_AI_PROVIDER=local_qwen APP_BACKUP_DIR="" DATA_DIR=/tmp/test-data APP_HEALTHCHECK_HOST="" PRIVATE_SERVICE_HOSTS="" INVOICE_OCR_URL=""
+USER root
+COPY requirements-dev.txt ./
+RUN pip install --no-cache-dir -r requirements-dev.txt
+COPY tests ./tests
+COPY scripts ./scripts
+COPY evals ./evals
+COPY deploy ./deploy
+COPY README.md Dockerfile ./
+RUN chown -R replylane:replylane /app
+USER replylane
+CMD ["python", "-m", "pytest", "-q", "-ra"]

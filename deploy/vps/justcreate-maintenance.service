@@ -1,0 +1,11 @@
+[Unit]
+Description=JustCreate health recovery and backups
+After=docker.service
+Requires=docker.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /opt/justcreate/deploy/vps/maintain.py
+TimeoutStartSec=180
+Nice=10
+UMask=0077

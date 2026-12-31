@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="196" height="238" viewBox="0 0 196 238" role="img" aria-label="Preview unavailable">
+  <rect width="196" height="238" fill="#f4f6f7"/>
+  <g fill="none" stroke="#8b969b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="75" y="80" width="46" height="42" rx="6"/>
+    <circle cx="89" cy="93" r="4"/>
+    <path d="m76 115 13-12 10 9 10-17 11 18"/>
+  </g>
+  <text x="98" y="145" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#626d73">Preview unavailable</text>
+</svg>

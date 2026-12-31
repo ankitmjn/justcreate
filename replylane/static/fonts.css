@@ -1,0 +1,15 @@
+/* Self hosted fonts, with licenses in fonts/lora-OFL.txt and fonts/inter-OFL.txt. */
+@font-face {
+  font-family: 'Lora';
+  src: url('/static/fonts/lora.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('/static/fonts/inter.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}

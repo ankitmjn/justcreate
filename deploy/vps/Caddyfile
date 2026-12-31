@@ -1,0 +1,5 @@
+{$JUSTCREATE_DOMAIN} {
+    encode gzip
+    reverse_proxy app:8040
+    header Strict-Transport-Security "max-age=31536000"
+}

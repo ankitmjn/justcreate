@@ -1,0 +1,151 @@
+{
+  "updated_at": "2026-12-25T12:50:45.753922+00:00",
+  "purpose": "Credential setup status, not benchmark results",
+  "providers": [
+    {
+      "provider": "OpenAI",
+      "model": "gpt-6.1-terra",
+      "credential_variable": "OPENAI_API_KEY",
+      "authentication_verified": true,
+      "generation_verified": true,
+      "verified_settings": {
+        "reasoning": {
+          "effort": "none"
+        }
+      },
+      "launch_candidate": true
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemini-helium",
+      "credential_variable": "GEMINI_API_KEY",
+      "authentication_verified": true,
+      "generation_verified": true,
+      "generation_status": "Excluded from launch by user decision. Preserve 18 valid scripts and all failures; no more retry requests authorized.",
+      "verified_settings": {
+        "thinkingLevel": "LOW"
+      },
+      "launch_candidate": false
+    },
+    {
+      "provider": "Claude",
+      "model": "claude-sonnet-5-5",
+      "credential_variable": "ANTHROPIC_API_KEY",
+      "authentication_verified": true,
+      "generation_verified": true,
+      "verified_api_version": "2026-10-21",
+      "verified_settings": {
+        "thinking": {
+          "type": "adaptive"
+        },
+        "output_config": {
+          "effort": "low"
+        }
+      },
+      "launch_candidate": true
+    },
+    {
+      "provider": "Alibaba Qwen",
+      "model": "qwen4-max",
+      "credential_variable": "DASHSCOPE_API_KEY",
+      "authentication_verified": true,
+      "generation_verified": true,
+      "base_url": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+      "verified_settings": {
+        "enable_thinking": false
+      },
+      "launch_candidate": true
+    }
+  ],
+  "benchmark_executed": true,
+  "notes": [
+    "The launch comparison now contains the full 30 briefs for OpenAI, Claude and Qwen, reusing 90 original scripts and 180 original machine assessments.",
+    "Gemini is excluded from launch by user instruction. Historical partial results and errors remain preserved.",
+    "The completed short reliability test supports the pairing recommendation recorded in decision.json. The application scripting route is now implemented in replylane/script_ai.py; the live pilot has now been restarted and the full scripting flow verified.",
+    "Machine scores and estimated edit bands are not human judgments. Actual human editing time remains unmeasured."
+  ],
+  "benchmark_complete": true,
+  "completed_scripts": 90,
+  "planned_scripts": 90,
+  "gemini_batch_attempts": 30,
+  "gemini_unattempted_briefs": 0,
+  "gemini_pending_scripts": 12,
+  "gemini_total_attempts": 43,
+  "gemini_recovery_attempts": 13,
+  "gemini_requests_on_20261222": 13,
+  "matched_review_groups": 30,
+  "launch_scope": [
+    "openai",
+    "claude",
+    "qwen"
+  ],
+  "launch_excluded": [
+    "gemini"
+  ],
+  "benchmark_scope": "90 scripts across the three launch candidates",
+  "historical_four_provider_benchmark_complete": false,
+  "historical_four_provider_completed_scripts": 108,
+  "reliability_status": "Completed short sequential and concurrent reliability test",
+  "recommended_primary_candidate": "claude",
+  "recommended_fallback_candidate": "openai",
+  "production_provider_changed": true,
+  "reliability_summary_path": "data/reel_comparison/20261222_reliability/summary.json",
+  "reliability_gate_passed": {
+    "claude": true,
+    "openai": true,
+    "qwen": true
+  },
+  "launch_recommendation": "Claude primary, OpenAI fallback",
+  "scripting_route_implemented": true,
+  "scripting_primary": "claude-sonnet-5-5",
+  "scripting_fallback": "gpt-6.1-terra",
+  "production_provider_change_scope": "Live pilot application restarted with Claude primary and OpenAI fallback. Public URL and tunnel preserved.",
+  "scripting_request_budget_seconds": 45,
+  "scripting_max_provider_attempts": {
+    "claude": 2,
+    "openai": 1
+  },
+  "scripting_review_required": true,
+  "scripting_live_smoke_verified": true,
+  "scripting_smoke_path": "data/reel_comparison/scripting_route_smoke_20261222.json",
+  "scripting_validation": {
+    "full_suite_passed": 2170,
+    "full_suite_seconds": 102.46,
+    "focused_scripting_tests_passed": 101,
+    "live_primary_verified": true,
+    "live_fallback_verified_with_injected_primary_failures": true,
+    "review_and_approval_required": true,
+    "credentials_found_in_changed_files": false,
+    "deployment_performed": false
+  },
+  "scripting_runtime_verification": {
+    "verified_at": "2026-12-22T09:58:34.532237+00:00",
+    "app_restarted": true,
+    "live_primary": "claude",
+    "fallback": "openai",
+    "fallback_test_scope": "Isolated instance of current application code with injected Claude failures and real OpenAI generation",
+    "live_application_fault_injection": false,
+    "both_provider_failure_preserves_saved_work": true,
+    "browser_review_and_approval_verified": true,
+    "outbound_messages": 0,
+    "report": "evals/reel_scripts/scripting_runtime_verification_20261222.md"
+  },
+  "creator_workflow": {
+    "implemented": true,
+    "source_brief_extraction": true,
+    "creator_story_and_filming_context": true,
+    "angle_and_hook_options": true,
+    "targeted_revisions_with_scene_locks": false,
+    "review_and_approval_required": true,
+    "full_suite_passed": 2243,
+    "focused_tests_passed": 165,
+    "verification_path": "data/reel_comparison/continuous_validation_20261225.json",
+    "live_restart_verified": true,
+    "main_editor": "continuous_spoken_script",
+    "conversational_revisions": true,
+    "optional_shots_after_saved_script": true,
+    "legacy_scene_history_preserved": true,
+    "private_revision_history_excluded_from_sharing": true,
+    "report": "evals/reel_scripts/continuous_workflow_20261225.md"
+  }
+}

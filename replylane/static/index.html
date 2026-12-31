@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fafbfb">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="JustCreate">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="description" content="JustCreate brings your replies, brand deals, and invoices into one creator workspace.">
+  <title>JustCreate · Your creator workspace</title>
+  
+  <link rel="stylesheet" href="/static/app.css?v=editorial-1">
+  <link rel="stylesheet" href="/static/invoices.css?v=invoice-billing-1">
+  <link rel="stylesheet" href="/static/brands.css?v=mailboxes-1">
+  <link rel="stylesheet" href="/static/media-kit.css?v=editorial-1">
+  <link rel="stylesheet" href="/static/business.css?v=editorial-1">
+  <link rel="stylesheet" href="/static/studio.css?v=reply-metrics-1">
+  <script src="/static/thumbnails.js?v=2" defer></script>
+  <script src="/static/app.js?v=reply-metrics-1" defer></script>
+  <script src="/static/demo.js?v=1" defer></script>
+  <link rel="stylesheet" href="/static/demo.css?v=1">
+  <script src="/static/earlier.js?v=webhook-recovery-20261231" defer></script>
+  <script src="/static/invoices.js?v=invoice-billing-1" defer></script>
+  <script src="/static/whatsapp.js?v=editorial-1" defer></script>
+  <script src="/static/brands.js?v=campaign-recovery-1" defer></script>
+  <script src="/static/media-kit.js?v=budget-counter-1" defer></script>
+  <script src="/static/business.js?v=deal-flow-2" defer></script>
+  <script src="/static/deal-workspace.js?v=reel-scripts-2" defer></script>
+  <script src="/static/reel-scripts.js?v=4" defer></script>
+  <link rel="stylesheet" href="/static/reel-scripts.css?v=3">
+  
+<link rel="icon" href="/static/favicon.ico?v=jc-1" sizes="16x16 24x24 32x32 48x48 64x64"><link rel="icon" href="/static/favicon.svg?v=jc-1" type="image/svg+xml"><link rel="apple-touch-icon" href="/static/apple-touch-icon.png?v=jc-1" sizes="180x180"><link rel="stylesheet" href="/static/brand.css?v=jc-1"><link rel="stylesheet" href="/static/workspace.css?v=ux-3"><script src="/static/workspace.js?v=pwa-1" defer></script><link rel="stylesheet" href="/static/deal-workspace.css?v=deal-flow-2"><link rel="stylesheet" href="/static/mobile.css?v=pwa-1"><script src="/static/pwa.js?v=pwa-1" defer></script></head>
+<body>
+  <dialog id="demo-dialog" class="test-dialog" aria-labelledby="demo-title">
+    <form id="demo-form">
+      <button type="button" id="demo-close" class="text-button">Close</button>
+      <h2 id="demo-title">Private demo mode</h2>
+      <p id="demo-status" role="status">Demo mode is off.</p>
+      <label for="demo-username">Your personal Instagram username</label>
+      <input id="demo-username" name="username" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="31" required>
+      <label for="demo-post">Dedicated post or Reel</label>
+      <select id="demo-post" name="media_id" required></select>
+      <label for="demo-keywords">Keywords, separated by commas</label>
+      <input id="demo-keywords" name="keywords" maxlength="1000" required>
+      <label for="demo-message">Demo DM</label>
+      <textarea id="demo-message" name="message" rows="3" maxlength="1000" required></textarea>
+      <label for="demo-link">Link, optional</label>
+      <input id="demo-link" name="link" type="url" maxlength="1000">
+      <label><input name="public_reply_enabled" type="checkbox"> Also reply publicly to the verified comment</label>
+      <label for="demo-public">Public replies, one per line, at least two when enabled</label>
+      <textarea id="demo-public" name="public_reply_options" rows="2" maxlength="5000"></textarea>
+      <p class="field-hint">Only new comments on this post qualify. Shares, older comments and followups are blocked. One initial demo reply is allowed per person and post.</p>
+      <p id="demo-error" class="form-error" role="alert"></p>
+      <button type="submit" class="button secondary">Save with demo off</button>
+      <button type="button" id="demo-refresh" class="button secondary">Check verification</button>
+      <button type="button" id="demo-toggle" class="button primary" disabled>Enable demo mode</button>
+    </form>
+  </dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <div id="loading" class="loading"><img class="brand-mark" src="/static/brand/justcreate-icon.svg?v=jc-1" alt="" width="36" height="36" aria-hidden="true"><span>Opening your workspace…</span></div>
+  <section id="login-view" class="login-view" hidden>
+    <div class="login-story">
+      <span class="studio-label">A SPACE FOR INDEPENDENT CREATORS</span>
+      <h2>You create.<br>We’ll help with<br><span>the rest.</span></h2>
+      <p>Every reply, every partnership, every invoice.<br>Your business, in your hands.</p>
+      <div class="login-index"><span>01 / REPLIES</span><span>02 / PARTNERSHIPS</span><span>03 / PAYMENTS</span></div>
+    </div>
+    <div class="login-card">
+      <a class="brand" href="/" aria-label="JustCreate home"><img class="brand-mark" src="/static/brand/justcreate-icon.svg?v=jc-1" alt="" width="36" height="36" aria-hidden="true">justcreate</a>
+      <p class="eyebrow">WELCOME TO YOUR STUDIO</p>
+      <h1>Let’s get to it.</h1>
+      <p>Sign in to your creator workspace.</p>
+      <form id="login-form">
+        <label for="password">Workspace password</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" required>
+        <button class="button primary full" type="submit">Open workspace <span aria-hidden="true">→</span></button>
+        <p id="login-error" class="form-error" role="alert"></p>
+      </form>
+      <p><a href="/beta">Creator sign in</a></p>
+    </div>
+  </section>
+  <div id="workspace" class="workspace" hidden>
+    <aside class="sidebar">
+      <a href="#home" class="brand" aria-label="JustCreate home"><img class="brand-mark" src="/static/brand/justcreate-icon.svg?v=jc-1" alt="" width="36" height="36" aria-hidden="true">justcreate</a>
+      <button id="mobile-menu" class="button secondary mobile-menu" type="button" aria-expanded="false" aria-controls="main-navigation">Menu</button>
+      <nav id="main-navigation" aria-label="Main navigation">
+        <button class="nav-item" data-view="home"><span class="nav-icon" data-icon="business"></span><span class="nav-label">Home</span><span id="business-reminder-count" class="nav-count" hidden>0</span></button>
+        <button class="nav-item" data-view="brands"><span class="nav-icon" data-icon="brand"></span><span class="nav-label">Brand deals</span></button>
+        <button class="nav-item" data-view="automations"><span class="nav-icon" data-icon="flow"></span><span class="nav-label">Automations</span><span id="nav-rule-count" class="nav-count">0</span><span id="attention-count" class="attention-count" hidden>0</span></button>
+        <button class="nav-item" data-view="invoices"><span class="nav-icon" data-icon="invoice"></span><span class="nav-label">Invoices</span></button>
+        <button class="nav-item" data-view="media-kit"><span class="nav-icon" data-icon="profile"></span><span class="nav-label">Media kit</span></button>
+        <button class="nav-item settings-nav" data-view="settings"><span class="nav-icon" data-icon="link"></span><span class="nav-label">Settings</span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="studio-signoff"><img class="studio-signoff-mark" src="/static/brand/justcreate-mark.svg?v=jc-1" alt="" width="36" height="36" aria-hidden="true"><span>Built around<br>your work.</span></div>
+        <p id="creator-workspace-identity" class="field-hint"></p>
+        <a id="beta-admin-link" href="/beta/admin" hidden>Manage private beta</a>
+        <div class="sidebar-links"><a href="/privacy">Privacy</a><a href="/data-deletion">Your data</a></div>
+      </div>
+    </aside>
+    <nav class="mobile-tabs" aria-label="Quick navigation"><button type="button" class="nav-item" data-view="home"><span class="nav-icon" data-icon="business"></span><span>Home</span></button><button type="button" class="nav-item" data-view="brands"><span class="nav-icon" data-icon="brand"></span><span>Deals</span></button><button type="button" class="nav-item" data-view="automations"><span class="nav-icon" data-icon="flow"></span><span>Replies</span></button><button type="button" class="nav-item" data-view="invoices"><span class="nav-icon" data-icon="invoice"></span><span>Invoices</span></button><button type="button" class="nav-item" data-view="settings"><span class="nav-icon" data-icon="profile"></span><span>Settings</span></button></nav>
+    <div class="main-shell">
+      <header class="topbar"><div class="breadcrumb">Workspace <span>/</span> <strong id="breadcrumb-current">Automations</strong></div><div class="topbar-right"><span id="mode-badge" class="mode-badge">Sandbox</span><span class="topbar-separator"></span><span class="avatar">Y</span><span id="account-name">Your studio</span><button id="logout-button" class="text-button" hidden>Sign out</button></div></header>
+      <div id="mode-banner" class="mode-banner"><span data-icon="flask"></span><span><strong>Sandbox workspace.</strong> Explore with sample posts. No Instagram messages are sent.</span><button data-view="connection">Connect Instagram <span>↗</span></button></div>
+      <div id="connection-status" class="connection-status" role="status" hidden>You are offline. Reconnect before saving changes or sending replies.</div>
+      <main>
+        <section id="view-home" class="view" hidden></section>
+        <section id="view-settings" class="view" hidden></section>
+        <section id="view-notifications" class="view" hidden></section>
+        <div id="health-alert" class="health-alert" role="alert" hidden></div>
+        <section id="view-invoices" class="view invoice-view" hidden></section>
+        <section id="view-invoice-editor" class="view invoice-view" hidden></section>
+        <section id="view-media-kit" class="view brand-view" hidden></section>
+        <section id="view-invoice-profile" class="view invoice-view" hidden></section>
+        <section id="view-automations" class="view">
+          <div class="page-heading"><div><p class="eyebrow">Your audience</p><h1>Your automations</h1><p class="heading-copy">Your content starts the conversation. Your replies keep it going.</p></div><button id="new-automation" class="button primary"><span data-icon="plus"></span>New automation</button></div>
+          <div class="section-tabs"><button class="selected" data-view="automations" aria-current="page">Automations</button><button data-view="activity">Activity</button></div>
+          <div class="automation-queue-summary"><span><strong id="stat-active">0</strong> Active automations</span><span><strong id="stat-queued">0</strong> Waiting to send</span></div>
+          <div class="stats-grid reply-stats">
+            <div class="stat"><span class="stat-label" id="stat-opening-label">Opening messages accepted</span><strong id="stat-opening">0</strong><span class="stat-foot">Includes conversations that later completed</span></div>
+            <div class="stat"><span class="stat-label">Awaiting follow or tap</span><strong id="stat-awaiting">0</strong><span class="stat-foot">People who need to follow or tap to continue</span></div>
+            <div class="stat"><span class="stat-label" id="stat-replies-label">Final replies accepted</span><strong id="stat-accepted">0</strong><span id="stat-replies-foot" class="stat-foot">Acceptance does not confirm delivery</span></div>
+          </div>
+          <p class="reply-metrics-note" id="reply-metrics-note">Counts are per conversation. Opening totals include completed flows. Acceptance does not confirm delivery.</p>
+          <div class="section-heading"><h2>Your automations <span id="rule-count">0</span></h2><span class="quiet-label">COMMENT → DIRECT MESSAGE</span></div>
+          <div id="automation-list"></div>
+          <div class="bottom-note"><span data-icon="shield"></span><span>Your connection stays private. Replies only run on posts you choose.</span><button data-view="activity">View activity <span>↗</span></button></div>
+        </section>
+        <section id="view-builder" class="view" hidden>
+          <button id="back-to-automations" class="back-button">← Back to automations</button>
+          <div class="builder-heading"><p class="eyebrow">AUTOMATION BUILDER</p><h1 id="builder-title">New automation</h1><p>Choose a post, set a trigger, and write something that sounds like you.</p></div>
+          <div id="duplicate-notice" class="duplicate-notice" hidden><strong>Copying your automation</strong><p id="duplicate-source-caption"></p><p>Select all the Reels you want to use, review the copied text and links, then activate your copies. Each selected Reel gets its own automation for new comments.</p></div>
+          <div class="builder-grid">
+            <form id="automation-form" class="editor">
+              <section class="editor-section"><div class="step-heading"><span class="step-number">01</span><div><h2 id="post-picker-title">Choose your post</h2><p id="post-picker-description">Only this post or Reel will trigger a reply.</p></div><button id="refresh-posts" type="button" class="icon-button" title="Refresh posts" aria-label="Refresh posts"><span data-icon="refresh"></span></button></div><div id="post-options" class="post-options"></div><div id="duplicate-selection" hidden><div class="duplicate-selection-bar"><strong id="duplicate-count" role="status" aria-live="polite">0 posts selected</strong><button type="button" id="clear-duplicate-selection" class="text-button">Clear selection</button></div><ol id="duplicate-post-list" class="duplicate-post-list"></ol></div><div id="selected-post-caption" class="selected-caption"></div></section>
+              <section class="editor-section"><div class="step-heading"><span class="step-number">02</span><div><h2>When someone comments…</h2><p>Choose which comments trigger a reply.</p></div></div><div class="segmented"><button type="button" data-match="keywords" class="selected">Specific keywords</button><button type="button" data-match="any">Any comment</button></div><div id="keyword-field"><label for="keywords">Your trigger words</label><input id="keywords" value="LINK" placeholder="LINK, details, guide" maxlength="1000"><p class="field-hint">Separate words or phrases with commas. Capitalization does not matter.</p></div><div id="any-comment-note" class="inline-note" hidden>Every new comment on this post can trigger your reply. Each person receives it once.</div>
+                <label class="follow-toggle" for="dm-share-enabled"><input type="checkbox" id="dm-share-enabled" aria-describedby="dm-share-hint"><span><strong>Also reply when they DM this post or Reel</strong><small>Start the same reply flow from an identifiable share or this post’s direct Instagram link.</small></span></label>
+                <details class="inline-help"><summary>How shared posts trigger a reply</summary><p id="dm-share-hint" class="field-hint">No keyword needed for an identifiable share. If Instagram cannot identify the post, they can use Copy link on the post and paste its direct Instagram link as a separate DM. Your follow requirement still applies, and each person receives the flow once per post across comments and shares.</p></details>
+                <p id="dm-share-setup-hint" class="field-hint" hidden>DM share replies need a connection update. Open Instagram connection and select Check connection.</p>
+              </section>
+              <section class="editor-section"><div class="step-heading"><span class="step-number">03</span><div><h2>Write your reply</h2><p>One personal message, with your link included.</p></div></div><label for="message">Your DM</label><textarea id="message" rows="5" required placeholder="Hey! So happy you liked it. Here’s the link you asked for ♡">Hey! So happy you liked it. Here’s the link you asked for ♡</textarea><div class="message-meta"><span>Sent as a direct message.</span><span id="message-count">0 / 1,000 bytes</span></div><label for="link">Link <span class="optional">optional</span></label><input id="link" type="url" placeholder="https://your-link.com" maxlength="1000"><p class="field-hint">Your link appears at the end of the message.</p></section>
+              <section class="editor-section public-section">
+                <label class="follow-toggle" for="public-reply-enabled"><input type="checkbox" id="public-reply-enabled"><span><strong>Reply to their comment</strong><small>Pick a public reply at random from your own wording.</small></span></label>
+                <div id="public-reply-editor" hidden>
+                  <p>Write 2 to 10 different replies. We post one under the triggering comment after Instagram accepts your opening DM.</p>
+                  <div id="public-reply-options"></div>
+                  <button id="add-public-option" type="button" class="button secondary">Add another reply</button>
+                  <p class="field-hint">Everyone can see this reply. Each person gets one per post. A random choice can repeat across different people.</p>
+                  <p id="public-reply-error" class="form-error" role="status"></p>
+                </div>
+              </section>
+              <section class="editor-section follow-section">
+                <label class="follow-toggle" for="require-follow"><input type="checkbox" id="require-follow"><span><strong>Require a follow</strong><small>Send the details only after Instagram confirms they follow you.</small></span></label>
+                <p id="follow-setup-hint" hidden>Follow checks need a connection update. Open Instagram connection and select Check connection.</p>
+                <div id="follow-explainer" hidden>
+                  <p>Make every message sound like you. Your final DM and link above are sent only after a verified follow.</p>
+                  <div class="follow-copy-step">
+                    <h3>First, open the conversation</h3>
+                    <p class="field-hint">Sent when their comment matches or an enabled DM share starts the flow. The button starts the follow check.</p>
+                    <label for="follow-opening-text">Opening message</label>
+                    <textarea id="follow-opening-text" data-follow-copy="opening_text" rows="4" aria-describedby="follow-opening-text-count"></textarea>
+                    <div class="message-meta"><span id="follow-opening-text-count"></span></div>
+                    <label for="follow-opening-button">Opening button label</label>
+                    <input id="follow-opening-button" data-follow-copy="opening_button" type="text" aria-describedby="follow-opening-button-count">
+                    <div class="message-meta"><span id="follow-opening-button-count"></span></div>
+                  </div>
+                  <div class="follow-copy-step">
+                    <h3>If they do not follow you yet</h3>
+                    <p class="field-hint">Invite them to follow, then tap to check again.</p>
+                    <label for="follow-reminder-text">Follow reminder</label>
+                    <textarea id="follow-reminder-text" data-follow-copy="follow_text" rows="4" aria-describedby="follow-reminder-text-count"></textarea>
+                    <div class="message-meta"><span id="follow-reminder-text-count"></span></div>
+                    <label for="follow-profile-button">Profile button label</label>
+                    <input id="follow-profile-button" data-follow-copy="profile_button" type="text" aria-describedby="follow-profile-button-count follow-profile-destination">
+                    <div class="message-meta"><span id="follow-profile-button-count"></span></div>
+                    <p class="field-hint" id="follow-profile-destination"></p>
+                    <label for="follow-check-button">Follow confirmation button label</label>
+                    <input id="follow-check-button" data-follow-copy="check_button" type="text" aria-describedby="follow-check-button-count">
+                    <div class="message-meta"><span id="follow-check-button-count"></span></div>
+                  </div>
+                  <p class="field-hint">If you rename a button, use that name in your message too. Each button keeps its action.</p>
+                  <button id="reset-follow-copy" type="button" class="text-button">Restore default wording</button>
+                </div>
+              </section>
+              <div class="editor-actions"><p><span data-icon="shield"></span><span id="activation-note">Only new comments after activation.</span></p><button id="activate-button" class="button primary" type="submit">Activate automation <span>↗</span></button></div>
+              <p id="editor-error" class="form-error" role="alert"></p>
+            </form>
+            <aside class="preview-column">
+              <div class="preview-label"><span class="live-dot"></span>MESSAGE PREVIEW</div>
+              <div class="phone"><div class="phone-camera"></div><div class="phone-header"><span>‹</span><span class="preview-avatar">Y</span><div><strong id="preview-account">yourstudio</strong><small>Instagram</small></div><span class="phone-menu">···</span></div><div class="phone-content"><div class="post-mini"><img id="preview-image" data-post-thumbnail src="/static/post-edit.svg?v=editorial-1" alt="Selected post preview"><span>They see your post.<br><strong>Something catches their eye.</strong></span></div><div class="comment-preview"><span class="comment-avatar">S</span><div><strong>sample_follower</strong><p id="preview-comment">LINK ♡</p></div><span class="comment-heart">♡</span></div><div id="public-reply-preview" class="public-reply-preview" hidden><small id="public-preview-label">One possible public reply</small><div class="public-preview-bubble"><strong id="public-preview-account"></strong><p id="public-preview-text"></p></div><button id="next-public-preview" class="text-button" type="button">Preview another reply</button></div><div class="flow-divider"><span>↓</span><p>Then, your reply</p></div><div id="follow-preview" class="follow-preview" hidden></div><div class="dm-preview" id="preview-message"></div><div class="preview-caption" id="preview-caption">Your message, automatically.</div></div><div class="phone-bottom"></div></div>
+              <div class="preview-disclaimer"><span data-icon="info"></span><p>Preview only. Instagram may place replies in Message Requests for people who do not follow you.</p></div>
+              
+            </aside>
+          </div>
+        </section>
+        <section id="view-activity" class="view" hidden>
+          <div class="simple-heading"><div><p class="eyebrow">Your audience</p><h1>Activity</h1><p>Follow a reply from the first comment to the final result.</p></div><button id="refresh-activity" class="button secondary"><span data-icon="refresh"></span>Refresh</button></div>
+          <div class="section-tabs"><button data-view="automations">Automations</button><button class="selected" data-view="activity" aria-current="page">Activity</button></div><div class="activity-toolbar"><div class="filter-buttons"><button data-filter="all" class="selected">All activity</button><button data-filter="accepted">Completed</button><button data-filter="waiting">Waiting for person</button><button data-filter="attention">Needs attention</button></div><span class="quiet-label">MOST RECENT 100 COMMENTS</span></div><div id="activity-list"></div>
+        </section>
+        <section id="view-connection" class="view" hidden>
+          <div class="simple-heading"><div><p class="eyebrow">Your studio</p><h1>Instagram connection</h1><p>Manage account access and check that your automations are connected.</p></div></div>
+          <div class="connection-grid"><div id="connection-card" class="connection-card"></div><div class="setup-card"><p class="eyebrow">BEFORE YOUR FIRST LIVE POST</p><h2>Three things to have ready.</h2><ol class="setup-list"><li><span>01</span><div><strong>A professional Instagram account</strong><p>A Creator or Business account that you own or manage.</p></div></li><li><span>02</span><div><strong>Permission to handle your replies</strong><p>Allow access to messages in Instagram. Your Meta app also needs the appropriate comment and messaging access.</p></div></li><li><span>03</span><div><strong>One automation provider for the test</strong><p>Pause your previous tool on the test post and check conversation routing to avoid conflicting replies.</p></div></li></ol></div></div>
+          <details class="developer-setup"><summary>Meta app setup <span>Complete this once before connecting Instagram</span></summary><div class="developer-content"><p>Create your app in <a href="https://developers.facebook.com/apps/" target="_blank" rel="noopener noreferrer">Meta for Developers</a>. Choose <strong>Manage messaging &amp; content on Instagram</strong>, then <strong>API setup with Unified login</strong>. Create a login configuration with only Instagram account, comment and messaging access.</p><div id="configuration-list"></div><label>Meta redirect URL</label><code id="callback-url"></code><label>Webhook callback URL</label><code id="webhook-url"></code><button id="load-meta-setup" class="button secondary" type="button" hidden>Enter Meta app details</button><p id="sandbox-setup-note" class="field-hint">Open the live workspace to configure Meta. This sandbox cannot send real messages.</p>
+            <div id="meta-setup-panel" hidden>
+              <p class="field-hint">Enter the Meta app secret here, never in chat. It is encrypted on the server and is never returned to the browser after saving.</p>
+              <form id="meta-setup-form" class="meta-setup-form">
+                <label for="meta-app-id">Meta app ID</label><input id="meta-app-id" inputmode="numeric" pattern="[0-9]{3,40}" required autocomplete="off">
+                <label for="meta-config-id">Login configuration ID</label><input id="meta-config-id" inputmode="numeric" pattern="[0-9]{3,40}" required autocomplete="off">
+                <label for="meta-app-secret">Meta app secret</label><input id="meta-app-secret" type="password" autocomplete="off" minlength="32" maxlength="32">
+                <p id="meta-secret-hint" class="field-hint"></p>
+                <label for="setup-workspace-password">Confirm your workspace password</label><input id="setup-workspace-password" type="password" autocomplete="current-password" required>
+                <button id="save-meta-setup" class="button primary" type="submit">Save Meta app details</button>
+                <p id="meta-setup-result" class="field-hint" role="status" aria-live="polite"></p>
+              </form>
+              <div class="meta-callbacks"><h3>Copy these into Meta</h3><p>Use these values under your app's webhook and basic settings.</p><label>Webhook verify token</label><code id="setup-verify-token"></code><label>Privacy policy URL</label><code id="setup-privacy-url"></code><label>Data deletion instructions URL</label><code id="setup-deletion-url"></code></div>
+              <p class="field-hint">After saving, verify the webhook in Meta and subscribe to comments, messages and messaging_postbacks. Then use Connect Instagram above. Your wife signs in directly with Meta. No messages send until you activate an automation for a chosen post.</p>
+            </div>
+          </div></details>
+        </section>
+      </main>
+      <footer class="page-footer"><span>JustCreate</span><span>Your work. Your way.</span><span id="worker-status">Checking worker…</span></footer>
+    </div>
+  </div>
+  <dialog id="unsaved-automation-dialog" class="test-dialog" aria-labelledby="unsaved-automation-title" aria-describedby="unsaved-automation-description">
+    <h2 id="unsaved-automation-title">Keep your changes?</h2>
+    <p id="unsaved-automation-description">Your automation has unsaved changes. Keep editing to finish them, or discard them to continue.</p>
+    <div class="delete-dialog-actions"><button id="keep-automation-editing" type="button" class="button primary" autofocus>Keep editing</button><button id="discard-automation-changes" type="button" class="button secondary">Discard changes</button></div>
+  </dialog>
+  <dialog id="test-dialog" class="test-dialog"><form id="test-form"><div class="dialog-top"><p class="eyebrow">TEST YOUR AUTOMATION</p><button type="button" id="close-test" class="icon-button" aria-label="Close test">×</button></div><h2 id="test-title">Leave a sample comment.</h2><p>Watch it move through your automation. Nothing is sent to Instagram.</p><label for="test-username">Sample username</label><input id="test-username" value="sample_follower" required maxlength="50"><div id="test-comment-field"><label for="test-comment">Their comment</label><input id="test-comment" value="LINK please!" required maxlength="2000"></div><div id="test-result" class="test-result" role="status" hidden></div><div id="follow-test-controls" hidden><p>Simulate their button tap and follow status:</p><div class="test-follow-buttons"><button type="button" class="button secondary" data-action="test-not-following">Not following yet</button><button type="button" class="button primary" data-action="test-following">Now following</button></div></div><button class="button primary full" type="submit" id="run-test">Test comment <span>↗</span></button><p class="field-hint">Use a different username to test another person. Repeated comments or shares from the same person on this post are skipped.</p></form></dialog>
+  <dialog id="delete-automation-dialog" class="test-dialog delete-dialog" aria-labelledby="delete-automation-title" aria-describedby="delete-automation-description">
+    <form id="delete-automation-form">
+      <p class="eyebrow">REMOVE AN AUTOMATION</p>
+      <h2 id="delete-automation-title">Delete this automation?</h2>
+      <p id="delete-post-caption" class="delete-post-caption"></p>
+      <p id="delete-automation-description">This stops pending DMs, follow checks, and public replies for this post. You can create a new automation for the post later.</p>
+      <p class="field-hint">Activity history and anything already sent stay in place. A reply already in progress may still finish. This cannot be undone.</p>
+      <p id="delete-automation-error" class="form-error" role="alert"></p>
+      <div class="delete-dialog-actions"><button id="cancel-delete-automation" type="button" class="button secondary" autofocus>Keep automation</button><button id="confirm-delete-automation" type="submit" class="button danger">Delete automation</button></div>
+    </form>
+  </dialog>
+  <dialog id="earlier-dialog" class="test-dialog earlier-dialog" aria-labelledby="earlier-title" aria-describedby="earlier-description">
+    <div class="dialog-top"><p class="eyebrow">A SECOND LOOK AT YOUR COMMENTS</p><button type="button" id="earlier-close" class="icon-button" aria-label="Close earlier comments">×</button></div>
+    <h2 id="earlier-title">Reply to earlier comments.</h2>
+    <div class="earlier-body">
+    <p id="earlier-caption" class="earlier-caption"></p>
+    <p id="earlier-description">Choose a reply method, review the people and messages, then confirm below. Checking comments does not send anything.</p>
+    <fieldset id="earlier-filter-controls" class="earlier-filter-controls" disabled>
+      <legend>Choose which comments to include</legend>
+      <label for="earlier-action">Reply method</label>
+      <select id="earlier-action"><option value="private_reply">Last seven days: send a DM</option><option value="invite">Older than seven days: invite them to DM LINKS</option></select>
+      <div id="earlier-invite-fields" hidden>
+        <label for="earlier-invite-text">Public invitation</label>
+        <textarea id="earlier-invite-text" rows="3" maxlength="500" aria-describedby="earlier-invite-hint"></textarea>
+        <p id="earlier-invite-hint" class="field-hint">Include LINKS so they know what to DM. After they message you, we send this post’s saved details immediately, without a follow check. If several posts qualify, we ask which one they mean. Invitations are posted gradually, at most one per minute.</p>
+      </div>
+      <label for="earlier-filter-mode">Comment filter</label>
+      <select id="earlier-filter-mode"><option value="saved">Use automation settings</option><option value="keywords">Only these keywords</option></select>
+      <div id="earlier-keyword-fields" hidden>
+        <label for="earlier-keywords">Keywords, separated by commas</label>
+        <input id="earlier-keywords" type="text" placeholder="LINK, LINKS" maxlength="1100" aria-describedby="earlier-keyword-hint" autocomplete="off">
+        <p id="earlier-keyword-hint" class="field-hint">A comment qualifies if it contains any listed word or phrase. Capitalization does not matter. LINK and LINKS match “Love! Links please”.</p>
+      </div>
+      <div class="earlier-filter-actions"><button type="button" id="earlier-link-preset" class="text-button">Use LINK and LINKS</button><button type="button" id="earlier-update" class="button secondary" disabled>Update preview</button></div>
+      <p class="field-hint">Applies only to this batch of earlier comments. To change future replies, edit the automation.</p>
+      <p id="earlier-filter-status" class="field-hint" role="status" aria-live="polite"></p>
+    </fieldset>
+    <p id="earlier-progress" role="status" aria-live="polite"></p>
+    <div id="earlier-results" hidden>
+      <div class="earlier-counts"><div><strong id="earlier-eligible-count">0</strong><span>People eligible</span></div><div><strong id="earlier-scanned-count">0</strong><span>Comments checked</span></div><div><strong id="earlier-skipped-count">0</strong><span>Comments skipped</span></div></div>
+      <p id="earlier-filter"></p>
+      <p id="earlier-limited" class="earlier-notice" hidden>This is a partial preview. A scan limit was reached or Instagram could not verify some saved comments. Only the eligible people listed here will be included.</p>
+      <ul id="earlier-reasons" class="earlier-reasons"></ul>
+      <details class="earlier-message-details"><summary>Review the messages they will receive</summary><div id="earlier-messages"></div></details>
+      <h3>Who will receive a reply</h3><p id="earlier-empty" hidden>No one qualifies in this preview. You can adjust the keywords above or check another post.</p><ol id="earlier-people" class="earlier-people"></ol>
+      <p class="field-hint">Already handled means recorded by JustCreate. Pause other tools on this post to avoid overlapping replies. Each person is included once. Eligibility is checked again before sending.</p>
+      <p class="field-hint">This preview expires after 15 minutes. Pausing the automation cancels pending replies.</p>
+    </div>
+    <p id="earlier-error" class="form-error" role="alert"></p>
+    </div>
+    <div class="earlier-actions"><button type="button" id="earlier-cancel" class="button secondary">Cancel</button><button type="button" id="earlier-send" class="button primary" disabled>Checking comments…</button></div>
+  </dialog>
+</body>
+</html>

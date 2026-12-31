@@ -1,0 +1,3 @@
+# Install only in .venv-qwen, never in the live automation environment.
+mlx-lm==0.32.2
+mlx==0.32.5

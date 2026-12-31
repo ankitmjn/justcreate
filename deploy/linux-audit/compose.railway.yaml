@@ -1,0 +1,54 @@
+name: justcreate-railway-audit
+services:
+  app:
+    image: justcreate-railway-audit:app
+    build:
+      context: ../..
+      dockerfile: deploy/railway/Dockerfile
+    environment:
+      APP_MODE: live
+      APP_SECRET: synthetic-linux-audit-secret-not-production
+      ADMIN_PASSWORD: synthetic-linux-audit-password
+      APP_BASE_URL: https://benchmark.local
+      APP_WORKERS_ENABLED: "true"
+      ENQUIRY_AI_PROVIDER: haiku
+    volumes:
+      - storage:/persist
+      - ./workload.py:/app/audit_workload.py:ro
+    ports: ["127.0.0.1:18040:8040"]
+    networks: [isolated, host_access]
+    mem_limit: 512m
+    memswap_limit: 512m
+    cpus: 1
+    pids_limit: 128
+    read_only: true
+    tmpfs: ["/tmp:size=64m,mode=1777"]
+    cap_drop: [ALL]
+    cap_add: [CHOWN, FOWNER, SETUID, SETGID, DAC_OVERRIDE]
+    security_opt: [no-new-privileges:true]
+  ocr:
+    image: justcreate-railway-audit:ocr
+    build:
+      context: ../..
+      dockerfile: deploy/vps/Dockerfile.ocr
+    environment:
+      OCR_HOST: "::"
+      PORT: "8050"
+    networks:
+      isolated:
+        aliases: [ocr.railway.internal]
+    mem_limit: 512m
+    memswap_limit: 512m
+    cpus: 0.5
+    pids_limit: 64
+    read_only: true
+    tmpfs: ["/tmp:size=64m,mode=1777"]
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+networks:
+  host_access: {}
+  isolated:
+    internal: true
+    enable_ipv6: true
+volumes:
+  storage: {}
