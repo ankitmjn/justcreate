@@ -57,7 +57,7 @@ def test_signed_text_hint_bypasses_idle_delay_but_still_needs_verified_conversat
     engine.next_follow_scan = now+300
     item = {'sender':{'id':'person-1'}, 'recipient':{'id':'live-account'},
             'timestamp':int(now*1000), 'message':{'mid':'label-hint','text':'Send me the details'}}
-    assert engine.receive_webhook({'entry':[{'id':'live-account','messaging':[item]}]}) == 0
+    assert engine.receive_webhook({'object':'instagram','entry':[{'id':'live-account','messaging':[item]}]}, signature_verified=True) == 0
     assert engine.follow_lookup.is_set()
     engine.service_follow_actions()
     engine.scan_thread.join(timeout=2)
